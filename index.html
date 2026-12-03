@@ -86,7 +86,7 @@
                             <a href="mailto:rebeccajackson@comcast.net"><i aria-hidden="true" class="fas fa-envelope"></i>&nbsp; rebeccajackson@comcast.net</a>
                         </div>
                         <p class="hero-lead">
-                            I'm a Master's in Computer Science student at Villanova (May 2027) with a passion for data analysis. Most recently, I was a <strong>Business Insights &amp; Analytics intern at Wawa</strong>, where I built ML sales forecasts and SQL analyses.
+                            I'm a Master's in Computer Science student at Villanova (May 2027) with a passion for data analysis. Most recently, I was a <strong>Business Insights &amp; Analytics intern at Wawa</strong>, where I built ML sales forecasts and SQL analyses. Right now I'm building a <strong>dbt and PostgreSQL pipeline</strong> that analyzes what drives Phillies home attendance.
                         </p>
                         <div class="btn-row">
                             <a class="btn btn-primary" href="https://www.linkedin.com/in/rjacks02" target="_blank" rel="noopener"><i aria-hidden="true" class="fab fa-linkedin-in"></i> LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>
@@ -171,7 +171,7 @@
                     <p>I was selected for a fully funded graduate assistantship with the Computer Science department, where I work 20 hours per week while completing my Master's degree as a full-time student.</p>
                     <ul>
                         <li>I'm the teaching assistant for <strong>Statistics in Computing</strong> and <strong>Agentic AI</strong>, where I teach R programming class sessions and grade data analysis and agentic LLM application projects (MCP, LangChain) for ~50 students.</li>
-                        <li>I lead ongoing research on <a href="#projects">Carbon Calculus</a>, extending its emissions and lifecycle cost models.</li>
+                        <li>I direct ongoing research on <a href="#projects">Carbon Calculus</a>, a React tool that models the net present value of CO₂ reduction strategies and visualizes cumulative and stacked lifecycle cost comparisons across user-defined scenarios.</li>
                     </ul>
                 </div>
 
@@ -221,16 +221,31 @@
                     <div class="entry-sub">
                         <span class="entry-links"><a class="tag-link" href="https://carboncalculus.com" target="_blank" rel="noopener"><i aria-hidden="true" class="fas fa-display"></i> Website<span class="sr-only"> (opens in a new tab)</span></a></span>
                     </div>
-                    <p>Dr. Sarah Cooney recommended me for this role based on my contributions to her research team, and Simon Brooks, a PhD student in Sustainable Engineering at Villanova, hired me to build an open-source web tool presenting the findings of his Carbon Calculus research in an interactive, accessible format. I built it with JavaScript, React, Recharts, and Vite, backed by Supabase and deployed on Vercel. The tool models CO₂ reductions and lifecycle costs, computing NPV across a case study → scenario → project data hierarchy. It features dynamic visualizations (cumulative and stacked comparisons) and validated JSON import/export so users can compare scenarios. I meet weekly with Simon and Dr. Cooney to iteratively refine the design and functionality, incorporating feedback from Sustainable Engineering PhD students and faculty along the way. It's the first undergraduate project funded by Villanova's Strategic Initiative for Climate, Justice, and Sustainability (SICJS), and it is now publicly available at <a href="https://carboncalculus.com" target="_blank" rel="noopener">carboncalculus.com<span class="sr-only"> (opens in a new tab)</span></a>. As a Graduate Assistant, I now lead ongoing research extending its emissions and lifecycle cost models.</p>
+                    <p>Dr. Sarah Cooney recommended me for this role based on my contributions to her research team, and Simon Brooks, a PhD student in Sustainable Engineering at Villanova, hired me to build an open-source web tool presenting the findings of his Carbon Calculus research in an interactive, accessible format. I built it with JavaScript, React, Recharts, and Vite, backed by Supabase and deployed on Vercel. The tool models CO₂ reductions and lifecycle costs, computing NPV across a case study → scenario → project data hierarchy. It features dynamic visualizations (cumulative and stacked comparisons) and validated JSON import/export so users can compare scenarios. I meet weekly with Simon and Dr. Cooney to iteratively refine the design and functionality, incorporating feedback from Sustainable Engineering PhD students and faculty along the way. It's the first undergraduate project funded by Villanova's Strategic Initiative for Climate, Justice, and Sustainability (SICJS), and it is now publicly available at <a href="https://carboncalculus.com" target="_blank" rel="noopener">carboncalculus.com<span class="sr-only"> (opens in a new tab)</span></a>. As a Graduate Assistant, I now direct ongoing research on the tool.</p>
+                </div>
+
+                <div class="entry">
+                    <div class="entry-head">
+                        <h3>Philadelphia Phillies Home Attendance Analysis</h3>
+                        <span class="entry-date">November 2026 – Present</span>
+                    </div>
+                    <div class="entry-sub">
+                        SQL &nbsp;·&nbsp; Python &nbsp;·&nbsp; PostgreSQL &nbsp;·&nbsp; dbt &nbsp;·&nbsp; Tableau &nbsp;·&nbsp; pandas
+                        <span class="entry-links">
+                            <a class="tag-link" href="https://public.tableau.com/app/profile/rebecca.jackson8757/viz/PhilliesHomeAttendance20152026_/Dashboard" target="_blank" rel="noopener"><i aria-hidden="true" class="fas fa-chart-column"></i> Dashboard<span class="sr-only"> (opens in a new tab)</span></a>
+                            <a class="tag-link" href="https://github.com/rjacks02/phillies-attendance" target="_blank" rel="noopener"><i aria-hidden="true" class="fab fa-github"></i> Code<span class="sr-only"> (opens in a new tab)</span></a>
+                        </span>
+                    </div>
+                    <p>I built an end-to-end ELT pipeline that loads Baseball Reference, Retrosheet, and Open-Meteo weather data into PostgreSQL and models it in dbt as a star schema (8 models, 22 passing data tests), covering 792 Phillies home games from 2015 to 2026 (excluding the 2020–21 seasons). I then analyzed what drives attendance and published the results as an interactive <a href="https://public.tableau.com/app/profile/rebecca.jackson8757/viz/PhilliesHomeAttendance20152026_/Dashboard" target="_blank" rel="noopener">Tableau Public dashboard<span class="sr-only"> (opens in a new tab)</span></a>. Season attendance closely tracked win percentage (r = 0.90), and games played with a 5+ game division lead drew 42,300 fans on average, compared with 26,200 when the team was 10+ games back.</p>
                 </div>
 
                 <div class="entry">
                     <div class="entry-head">
                         <h3>YouTube Video Perception Timeline</h3>
-                        <span class="entry-date">October 2026 – Present</span>
+                        <span class="entry-date">October 2026 – December 2026</span>
                     </div>
-                    <div class="entry-sub">React &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; YouTube Data API</div>
-                    <p>I'm building an app with a 2-person team that tracks how a video's audience reception changes over time by combining YouTube engagement metrics with comment sentiment analysis. I'm designing the pipeline that pulls comments and metrics through the YouTube Data API, scores sentiment with a pre-trained model, and visualizes trends on an interactive timeline.</p>
+                    <div class="entry-sub">NLP &nbsp;·&nbsp; Hugging Face Transformers &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; YouTube Data API</div>
+                    <p>I built a sentiment analytics app with a 2-person team that pulls engagement metrics and comments through the YouTube Data API to track how a video's audience reception changes year over year, testing it on 13,000+ comments across 10 videos. To choose a sentiment model, I benchmarked VADER against RoBERTa on 200 hand-labeled comments: RoBERTa matched the labels on 79% of comments (vs. 56.5%), caught 65% of negative comments (vs. 43%), and cut per-video error from 14.0 to 8.5 points, but ran about 100x slower.</p>
                 </div>
 
                 <div class="entry">
@@ -290,6 +305,8 @@
                         <div class="pill-group">
                             <span class="pill">Tableau</span>
                             <span class="pill">Snowflake</span>
+                            <span class="pill">PostgreSQL</span>
+                            <span class="pill">dbt</span>
                             <span class="pill">Excel</span>
                         </div>
                     </div>
@@ -302,8 +319,9 @@
                             <span class="pill">Seaborn</span>
                             <span class="pill">Scikit-Learn</span>
                             <span class="pill">LightGBM</span>
-                            <span class="pill">Jupyter</span>
                             <span class="pill">PyTorch</span>
+                            <span class="pill">Hugging Face Transformers</span>
+                            <span class="pill">Jupyter</span>
                         </div>
                     </div>
                     <div class="skills-col">
@@ -315,6 +333,7 @@
                             <span class="pill">Time-Series Forecasting</span>
                             <span class="pill">Machine Learning</span>
                             <span class="pill">Sentiment Analysis</span>
+                            <span class="pill">NLP</span>
                         </div>
                     </div>
                 </div>
@@ -354,7 +373,7 @@
                         MATCH Program
                         <span class="entry-links"><a class="tag-link" href="https://doi.org/10.1145/3679318.3685373" target="_blank" rel="noopener"><i aria-hidden="true" class="far fa-file"></i> Published Paper<span class="sr-only"> (opens in a new tab)</span></a></span>
                     </div>
-                    <p>I joined this Computer Science research team under Dr. Sarah Cooney through Villanova's First-Year MATCH Program. The project, categorized under Sustainable Human-Computer Interaction (SHCI), examined the #haul trend on YouTube through the #sheinhaul and #thrifthaul lenses. I built Python programs against YouTube's Public Data API to collect and analyze roughly 1,000 videos across two subsets, one per hashtag, which the team then manually verified given the API's inconsistency. We coded each video, description, and comment section for pro- or anti-consumption themes and analyzed the results with a focus on sustainability across video-sharing platforms, applying data modeling, text analysis, and visualization techniques throughout. The resulting paper was accepted and published at NordiCHI 2024.</p>
+                    <p>I joined this Computer Science research team under Dr. Sarah Cooney through Villanova's First-Year MATCH Program. The project, categorized under Sustainable Human-Computer Interaction (SHCI), examined the #haul trend on YouTube through the #sheinhaul and #thrifthaul lenses. I built Python programs against the YouTube Data API to pull 1,000+ videos and their engagement metrics across two subsets, one per hashtag, then cleaned the data down to 708 verified records given the API's inconsistency, and the team ran a mixed-methods analysis on the result. We coded each video, description, and comment section for pro- or anti-consumption themes and analyzed the results with a focus on sustainability across video-sharing platforms, applying data modeling, text analysis, and visualization techniques throughout. The resulting paper was accepted and published at NordiCHI 2024.</p>
                 </div>
 
                 <div class="entry">
@@ -390,10 +409,9 @@
                     <div class="award-card">
                         <div class="award-icon"><i aria-hidden="true" class="fas fa-trophy"></i></div>
                         <h4>ICPC Competition, Division 1</h4>
-                        <span class="award-date">2025</span>
+                        <span class="award-date">2025, 2026</span>
                         <ul>
-                            <li>2nd place at competing location</li>
-                            <li>20th place, Mid-Atlantic region</li>
+                            <li>2nd place at competing location in both 2025 and 2026</li>
                         </ul>
                     </div>
                     <div class="award-card">
@@ -408,7 +426,6 @@
                         <span class="award-date">November 2024</span>
                         <ul>
                             <li>1st place at competing location</li>
-                            <li>8th place, Mid-Atlantic region</li>
                         </ul>
                     </div>
                 </div>
@@ -454,7 +471,7 @@
                         <span class="entry-date">September 2024 – Present</span>
                     </div>
                     <div class="entry-sub">President</div>
-                    <p>I practiced independently on Kattis throughout freshman year before officially joining the team as a sophomore, and was soon named Vice President. I'm now ranked 3rd individually in Pennsylvania. In November 2024, my teammate and I traveled to Wilkes University for the ICPC Division 2 Mid-Atlantic competition, solving Python problems over five hours (individually at first, then collaborating on the harder ones) to place 1st at our location and 8th across the entire Mid-Atlantic region. That performance contributed to my hire as a Competitive Programming TA in Spring 2025, and I moved up to compete in Division 1 the following year, placing 2nd at our competition site and 20th in the Mid-Atlantic region. The team's faculty advisor has since named me President, and I now lead weekly practice sessions for 130+ members across all skill levels and languages.</p>
+                    <p>I practiced independently on Kattis throughout freshman year before officially joining the team as a sophomore, and was soon named Vice President. I'm now ranked 3rd individually in Pennsylvania. In November 2024, my teammate and I traveled to Wilkes University for the ICPC Division 2 Mid-Atlantic competition, solving Python problems over five hours (individually at first, then collaborating on the harder ones) to place 1st at our location. That performance contributed to my hire as a Competitive Programming TA in Spring 2025, and I moved up to compete in Division 1 the following year, placing 2nd at our competition site in both 2025 and 2026. The team's faculty advisor has since named me President, and I now lead weekly Python, C++, and Java practice sessions for 130+ members across all skill levels.</p>
                 </div>
 
                 <div class="entry">
